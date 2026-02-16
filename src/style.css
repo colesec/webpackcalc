@@ -18,13 +18,15 @@ body{
 .numDiv{
   grid-template-columns: repeat(2, 200px);
   display: grid;
-  gap: 10px;
+  column-gap: 10px;
+  justify-items: center;
 }
 
 input {
   background-color: #bdd7e0;
   border: none;
   padding: 5px;
+  width: 100%;
   color: #3A6289;
   text-align: center;
   font-weight: 700;
